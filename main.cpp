@@ -1,7 +1,7 @@
 #include <fstream>
 #include <iostream>
 using namespace std;
- //https://4f55c.sdkdns2.com/#/register?code=0nxFmKPu
+
 int main ()
 {
     
